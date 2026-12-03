@@ -1,5 +1,10 @@
 @use '../login/login.component';
 
+:host {
+  display: block;
+  width: 100%;
+}
+
 .terms {
   margin-bottom: 1rem;
 }
